@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "ofi-note",
+    "slug": "ofi-note",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ofinote.app"
+    },
+    "android": {
+      "package": "com.ofinote.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E4E5F"
+      }
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "icon": "./assets/icon.png",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
